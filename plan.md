@@ -1,4 +1,3 @@
-
 # Chezapay Betting Web Application - Technical Plan
 
 ## 1. Project Overview
@@ -67,3 +66,13 @@ Develop a full-stack betting web application named "Chezapay" with manual M-Pesa
 2. Create this `plan.md` file using `create_plan`.
 3. Transfer control to the `frontend_engineer` agent to begin UI/UX development and integrate with backend APIs, ensuring it runs `generate_images_bulk` first.
 4. Concurrently or subsequently, the `supabase_engineer` agent will be engaged for backend development.
+
+## Deployment to Vercel
+
+[![Deploy to Vercel](https://vercel.com/button)](YOUR_VERCEL_DEPLOYMENT_URL)
+
+To deploy this project to Vercel:
+1.  Create a new project on Vercel.
+2.  Connect your GitHub repository.
+3.  Vercel will automatically detect the framework and build settings.
+4.  Configure environment variables if necessary (e.g., database connection strings).
